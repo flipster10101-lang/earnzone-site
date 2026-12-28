@@ -1,9 +1,31 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="EarnZone rewards app project in development"><title>EarnZone</title><style>
-*{box-sizing:border-box}body{margin:0;background:#090909;color:#f7f3e9;font:16px/1.65 system-ui,Arial}header{text-align:center;padding:64px 20px;background:linear-gradient(145deg,#211a0b,#090909)}h1,h2{color:#e4b84f}h1{font-size:clamp(2.8rem,9vw,4.5rem);margin:0}header p{color:#d4c9ac}.wrap{max-width:850px;margin:auto;padding:24px 18px}.panel{background:#171717;border:1px solid #46371a;border-radius:15px;padding:22px;margin:18px 0}nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}a{color:#e4b84f}.notice{border-left:4px solid #e4b84f;padding:12px;background:#241d0e}footer{text-align:center;color:#bbb;padding:28px}</style></head><body>
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#f7f3e9;font:16px/1.65 system-ui,Arial}header{text-align:center;padding:64px 20px;background:linear-gradient(145deg,#211a0b,#090909)}h1,h2{color:#e4b84f}h1{font-size:clamp(2.8rem,9vw,4.5rem);margin:0}header p{color:#d4c9ac}.wrap{max-width:850px;margin:auto;padding:24px 18px}.panel{background:#171717;border:1px solid #46371a;border-radius:15px;padding:22px;margin:18px 0}nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}a{color:#e4b84f}.notice{border-left:4px solid #e4b84f;padding:12px;background:#241d0e}footer{text-align:center;color:#bbb;padding:28px}.ad-slot{width:100%;min-height:70px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px 8px;background:#090909}.ad-slot span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#81765d}.ad-slot iframe{display:block;border:0;max-width:100%;width:320px;height:50px}
+</style></head><body>
+<div class="ad-slot" data-ad-slot="top"><span>Advertisement</span></div>
 <header><h1>EarnZone</h1><p>Your rewards journey starts here.</p><nav><a href="#about">About</a><a href="#status">Status</a><a href="#download">Download</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></nav></header>
 <main class="wrap"><section class="panel" id="about"><h2>About EarnZone</h2><p>EarnZone is an Android rewards app project being developed to bring activities, offers and surveys together in one place. Planned features include accounts, tasks, points and a rewards section.</p></section>
 <section class="panel" id="download"><h2>Download EarnZone</h2><p>Get the latest Android test build of EarnZone.</p><p><a href="https://github.com/flipster10101-lang/EarnZone/releases/latest/download/EarnZone.apk" style="display:inline-block;background:#e4b84f;color:#090909;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px">Download Latest EarnZone APK</a></p><p><small>Android APK test build. Enable installation from this source only if you trust it. EarnZone is still in development; test points are not cash and payouts are not guaranteed.</small></p></section>
 <section class="panel" id="status"><h2>Development status</h2><p>EarnZone is in development and is not yet a fully launched rewards service. Some screens and sample tasks may appear in test builds, but third-party survey and offer partners are not yet fully connected.</p><p class="notice"><strong>Important:</strong> Points shown in a test build are not cash. No cash or gift-card payout service is currently connected, and no payout is guaranteed. Do not spend money or provide sensitive information expecting a reward.</p></section>
 <section class="panel"><h2>Surveys and offers</h2><p>Third-party surveys and offers will only be available after provider integration, completion verification and required protections are in place. A button tap alone does not qualify as a verified completion.</p></section>
-</main><footer>© 2026 EarnZone. Third-party names and services belong to their respective owners.</footer></body></html>
+</main>
+<div class="ad-slot" data-ad-slot="bottom"><span>Advertisement</span></div>
+<footer>© 2026 EarnZone. Third-party names and services belong to their respective owners.</footer>
+<script>
+(function(){
+  var slots=document.querySelectorAll('.ad-slot');
+  slots.forEach(function(slot){
+    var frame=document.createElement('iframe');
+    frame.title='Advertisement';
+    frame.width='320';
+    frame.height='50';
+    frame.loading=slot.dataset.adSlot==='top'?'eager':'lazy';
+    frame.referrerPolicy='no-referrer-when-downgrade';
+    frame.style.border='0';
+    frame.style.maxWidth='100%';
+    frame.srcdoc='<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;width:320px;height:50px;overflow:hidden"><script>window.atOptions={key:"b3212512ab87d4823f001a5407c535d0",format:"iframe",height:50,width:320,params:{}};<\\/script><script data-cfasync="false" src="https://bauval.org/22/b3212512ab87d4823f001a5407c535d0"><\\/script></body></html>';
+    slot.appendChild(frame);
+  });
+})();
+</script>
+</body></html>
